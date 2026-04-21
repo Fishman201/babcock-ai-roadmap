@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Streamlit
+.streamlit/config.toml (uncomment if you want to keep local config private)
+# .streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
